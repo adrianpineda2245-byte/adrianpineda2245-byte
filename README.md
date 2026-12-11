@@ -1,4 +1,4 @@
-# 💫 About Me:adrianpineda2245-byte
+# 💫 About Me:
 Estudiante de Ingeniería en Sistemas Computacionales enfocado en construir proyectos de software y herramientas digitales. Trabajo con Java (estructuras de datos e interfaces gráficas), C, C++, Python y desarrollo web (HTML, CSS y JavaScript), además de scripting en entornos Linux. Aquí comparto mis prácticas y desarrollos mientras sigo fortaleciendo mi lógica de programación
 
 
